@@ -16,6 +16,10 @@ This extension was probably included as a dependency of one of the following ext
 
 The above extensions call into this extension to provide a unified way of downloading shared .NET Runtimes or .NET SDKs. If you already have an installation of .NET that you'd like to use, see [the troubleshooting section below](#i-already-have-a-net-runtime-or-sdk-installed-and-i-want-to-use-it). If you want to remove this extension completely, you will need to uninstall any extensions that depend on it first. If this extension is uninstalled, any .NET Runtimes installed by it will also be removed.
 
+## Using the Agents window
+
+The .NET Install Tool supports the VS Code Agents window, allowing extensions that run there to acquire .NET without a manual extension-enablement override. Dependent extensions must also declare support for the Agents window.
+
 ## Using the extension yourself
 
 As of version 2.0.2, you can install the .NET SDK using part of our private API via the VS Code Command Palette!
