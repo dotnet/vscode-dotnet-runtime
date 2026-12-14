@@ -39,7 +39,10 @@
                 "dotnetAcquisitionExtension.allowInvalidPaths"
             ]
         },
-        "virtualWorkspaces": true
+        "virtualWorkspaces": true,
+        "agentsWindow": {
+            "supported": true
+        }
     },
     "activationEvents": [
         "onStartupFinished"
